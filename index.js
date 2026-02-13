@@ -27,14 +27,14 @@ marksBtn.addEventListener("click", function(){
 
 function thePassword(){
     let allCharacters = marks +  upperCases +lowerCases
-    let length = inputEl.value 
+    let length = Number(inputEl.value )
     if (length < 6  || length > 16 ){
         result.textContent = "Choose the number between 6 and 16 "
         return
     }
-    if(lowerOn) allChars += lowerCases
-    if(upperOn) allChars += upperCases
-    if(marksOn) allChars += marks
+    if(lowerOn) allCharacters += lowerCases
+    if(upperOn) allCharacters += upperCases
+    if(marksOn) allCharacters += marks
 
 
     let password = ""
