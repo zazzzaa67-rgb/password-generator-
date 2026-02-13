@@ -1,0 +1,89 @@
+body{
+    background-color: #1b263b;
+    margin: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    align-items: center;
+}
+h1{
+    color:green;
+    font-weight: bold;
+    text-align: center;
+}
+h2{
+    color: green;
+    font-weight: bold;
+    text-align: center;
+}
+.details{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center ;
+    justify-content: space-around;
+    
+}
+.part{
+    display: flex;
+    width: 250px;
+    height: 50px;
+    justify-content: space-around;
+    padding: 10px;
+    background-color: #003049;
+    margin: 20px;
+    border: 3px solid green;
+    border-radius: 6px;
+    color : white;
+    padding : 10px
+
+}
+.makingPassword{
+    display: block;
+    margin : 10px auto ;
+    width: 200px;
+    padding: 10px 15px;
+    border: 2px solid green;
+    border-radius: 6px ;
+    text-align: center ;
+    font-weight: bold;
+    font-style: italic;
+    background-color: #003049;
+    color:white;
+    
+}
+input{
+    width: 30px ;
+    height: 30px;
+    border-radius: 6px ;
+    border:none;
+    align-self: center; 
+}
+.right{
+    width : 30px;
+    height: 30px ;
+    border :1px solid black;
+    border-radius: 6px ;
+    margin-right: 0;
+    align-self: center;
+}
+.ThePassword{
+    width : 300px  ;
+    text-align: center ;
+    font-weight: bold;
+    display:block;
+    margin : 20px auto ;
+    background-color: #1b263b;
+    border : 3px solid green;
+    border-radius: 6px ;
+    padding : 15px 20px ;
+    color : white;
+    
+}
+.right:hover{
+    border: 3px solid black;
+    border-radius: 6px;
+    background-color: green;
+}
+.makingPassword:hover{
+    border: 2px solid royalblue;
+    border-radius: 6px ;
+}
