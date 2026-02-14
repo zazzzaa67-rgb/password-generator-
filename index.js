@@ -26,21 +26,31 @@ marksBtn.addEventListener("click", function(){
 })
 
 function thePassword(){
-    let allCharacters = marks +  upperCases +lowerCases
-    let length = Number(inputEl.value )
+    let allCharacters = []
+
+    let length = Number(inputEl.value)
+
     if (length < 6  || length > 16 ){
-        result.textContent = "Choose the number between 6 and 16 "
+        result.textContent = "Choose the number between 6 and 16"
         return
     }
-    if(lowerOn) allCharacters += lowerCases
-    if(upperOn) allCharacters += upperCases
-    if(marksOn) allCharacters += marks
 
+    if(lowerOn) allCharacters = allCharacters.concat(lowerCases)
+    if(upperOn) allCharacters = allCharacters.concat(upperCases)
+    if(marksOn) allCharacters = allCharacters.concat(marks)
+
+    if(allCharacters.length === 0){
+        result.textContent = "Choose at least one option!"
+        return
+    }
 
     let password = ""
+
     for(let i = 0 ; i < length ; i++){
-        let randomIndex = Math.floor(Math.random() * allCharacters.length) + 1
-        password += allCharacters[randomIndex] 
-    } 
+        let randomIndex = Math.floor(Math.random() * allCharacters.length)
+        password += allCharacters[randomIndex]
+    }
+
     result.textContent = "This is your password: " + password
 }
+
